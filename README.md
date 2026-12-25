@@ -1,6 +1,7 @@
 ## Hi there GitHub!
 
-My portfolio: `[alemonta.com](https://alemonta.com)`
+My portfolio:
+[alemonta.com](https://alemonta.com)
 Ongoing projects:
 
 - **multiuse-webchat**
