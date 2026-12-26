@@ -10,3 +10,6 @@ Currently ongoing projects:
 
 - **`pollacas.fun` web infrastructure**
   > Private project about making web service to satisfy needs and make our own entertaiment inside my friend group.
+
+- **SOTY website**
+  > Public OpenSource Non-profit project for making top 5 of the best songs you've heard that month and at the end of the year make a top 5 of the best songs you've heard throughout the year and choose your SOTY (song of the year).
